@@ -1,5 +1,4 @@
 ---
-title: brand.yml demo
 brand: brand-1.yml
 ---
 
@@ -16,7 +15,7 @@ fib <- function(n) {
   if (n <= 0) {
     return(NULL)
   } else if (n < 3) {
-    return(n-1)
+    return(n - 1)
   } else {
     return(fib(n - 1) + fib(n - 2))
   }

@@ -1,17 +1,10 @@
 color:
-  background: '#bfe3ff'
-  foreground: '#116633'
+  background: '#f3f3f8'
+  foreground: '#113322'
 typography:
-  fonts:
-    - family: Open Sans
-      source: google
-    - family: Roboto Slab
-      source: google
-    - family: Fira Code
-      source: google
-  base: Open Sans
+  base: Helvetica Neue
   headings:
-    family: Roboto Slab
+    family: American Typewriter
     color: '#111133'
 logo:
   small: sun-face.png
