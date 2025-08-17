@@ -1,0 +1,24 @@
+---
+title: test demo
+format: revealjs
+---
+
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+``` {.yaml filename="brand.yml"}
+{{< include "brand/brand-1.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand/brand-1.png)
+:::
+
+::::
+

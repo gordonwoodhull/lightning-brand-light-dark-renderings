@@ -1,0 +1,17 @@
+color:
+  background: '#bfe3ff'
+  foreground: '#116633'
+typography:
+  fonts:
+    - family: Open Sans
+      source: google
+    - family: Roboto Slab
+      source: google
+    - family: Fira Code
+      source: google
+  base: Open Sans
+  headings:
+    family: Roboto Slab
+    color: '#111133'
+logo:
+  small: sun-face.png

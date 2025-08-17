@@ -1,0 +1,38 @@
+---
+title: spiral in altair
+---
+
+
+```{python}
+import altair as alt, pandas as pd, numpy as np
+
+_ = alt.renderers.enable('html')
+
+# r = np.arange(0, 2, 0.01)
+# t = 2 * np.pi * r
+# alt.Chart(pd.DataFrame(
+#   {
+#     'x': r*np.cos(t),
+#     'y': r*np.sin(t)
+#     }
+#     )).mark_line().encode(x='x', y='y')
+
+# Create data
+r = np.arange(0, 2, 0.01)
+theta = 2 * np.pi * r
+x = r * np.cos(theta)
+y = r * np.sin(theta)
+
+# Create DataFrame
+df = pd.DataFrame({'x': x, 'y': y})
+
+# Create plot
+alt.Chart(df).mark_line().encode(
+    x='x',
+    y='y'
+).properties(
+    width=400,
+    height=400
+)
+
+```
