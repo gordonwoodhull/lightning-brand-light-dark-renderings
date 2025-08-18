@@ -1,16 +1,21 @@
 ---
-title: test demo
+title: brand.yml and dark mode in quarto
 format: revealjs
 margin: 0.04
 revealjs-plugins:
  - imagemover
+format-pos: 850px
+demo-width: 520px
+demo-left: 530px
+demo-top: 42px
+demo-style: "border: 1px solid #bbb; border-radius: 4px;"
 ---
 
 ::: {#filename filename=index.qmd}
 :::
 
 
-::: {.absolute top=0 left=850px}
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: html
 ```
@@ -29,14 +34,14 @@ format: html
 
 ::: {.column width="50%"}
 
-![](brand-mono/brand-mono-html.png){.absolute width=520px left=530px top=42px style="border: 1px solid #bbb; border-radius: 4px;"}
+![](brand-mono/brand-mono-html.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
 :::
 
 ::::
 
 ---
 
-::: {.absolute top=0 left=850px}
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: typst
 ```
@@ -55,7 +60,7 @@ format: typst
 
 ::: {.column width="50%"}
 
-![](brand-mono/brand-mono-typst.png){.absolute width=520px left=530px top=42px style="border: 1px solid #bbb; border-radius: 4px;"}
+![](brand-mono/brand-mono-typst.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
 :::
 
 ::::
