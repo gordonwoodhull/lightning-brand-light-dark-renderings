@@ -1,0 +1,15 @@
+---
+title: spiral in ggplot
+---
+
+
+```{r}
+library(ggplot2)
+
+r <- seq(0, 2, by=0.01)
+theta <- 2 * pi * r
+ggplot(data.frame(x=r*cos(theta), y=r*sin(theta)), aes(x, y)) +
+  geom_path() +
+  coord_fixed() +
+  theme_minimal()
+```
