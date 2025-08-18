@@ -1,11 +1,12 @@
 ---
 title: brand.yml demo
 format:
-  # html: default
-  typst:
-    logo:
-      padding: 1.4in 0.75in
+  revealjs: default
 ---
+
+
+### This is a heading
+
 Here is text with a [link](https://example.com).
 
 And some inline code: `def identity(x): return x`{.python}

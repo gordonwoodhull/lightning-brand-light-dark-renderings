@@ -4,7 +4,7 @@ format: revealjs
 margin: 0.04
 revealjs-plugins:
  - imagemover
-format-pos: 850px
+format-pos: 800px
 demo-width: 520px
 demo-left: 530px
 demo-top: 42px
@@ -26,7 +26,7 @@ format: html
 ::: {.column width="50%" style="padding-top: 54px"}
 
 ``` {.yaml filename="_brand.yml"}
-{{< include "brand-mono/_brand.yml" >}}
+{{< include "brand-mono-html/_brand.yml" >}}
 
 ```
 
@@ -34,7 +34,60 @@ format: html
 
 ::: {.column width="50%"}
 
-![](brand-mono/brand-mono-html.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+![](brand-mono-html/brand-mono-html.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: dashboard
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-mono-dashboard/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-mono-dashboard/brand-mono-dashboard.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: revealjs
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-mono-revealjs/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-mono-revealjs/brand-mono-revealjs.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
 :::
 
 ::::
@@ -52,7 +105,7 @@ format: typst
 ::: {.column width="50%" style="padding-top: 54px"}
 
 ``` {.yaml filename="_brand.yml"}
-{{< include "brand-mono/_brand.yml" >}}
+{{< include "brand-mono-typst/_brand.yml" >}}
 
 ```
 
@@ -60,7 +113,7 @@ format: typst
 
 ::: {.column width="50%"}
 
-![](brand-mono/brand-mono-typst.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+![](brand-mono-typst/brand-mono-typst.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
 :::
 
 ::::

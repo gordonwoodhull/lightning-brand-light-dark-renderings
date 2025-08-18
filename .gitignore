@@ -4,3 +4,4 @@ _site/
 .quarto/
 .python-version
 .DS_Store
+.gitignore
