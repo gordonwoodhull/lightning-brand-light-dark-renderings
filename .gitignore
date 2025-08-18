@@ -1,2 +1,6 @@
 *.html
 *_files/
+_site/
+.quarto/
+.python-version
+.DS_Store

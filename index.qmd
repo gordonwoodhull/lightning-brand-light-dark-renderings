@@ -1,20 +1,27 @@
 ---
 title: test demo
 format: revealjs
+margin: 0.04
 revealjs-plugins:
  - imagemover
 ---
 
-::: {#filename filename=test.qmd}
+::: {#filename filename=index.qmd}
 :::
 
 
+::: {.absolute top=0 left=850px}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: html
+```
+:::
+
 :::: {.columns}
 
-::: {.column width="50%"}
+::: {.column width="50%" style="padding-top: 54px"}
 
-``` {.yaml filename="brand.yml"}
-{{< include "brand/brand-1.yml" >}}
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-mono/_brand.yml" >}}
 
 ```
 
@@ -22,8 +29,33 @@ revealjs-plugins:
 
 ::: {.column width="50%"}
 
-![](brand/brand-1.png){#imagemover}
+![](brand-mono/brand-mono-html.png){.absolute width=520px left=530px top=42px style="border: 1px solid #bbb; border-radius: 4px;"}
 :::
 
 ::::
 
+---
+
+::: {.absolute top=0 left=850px}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: typst
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-mono/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-mono/brand-mono-typst.png){.absolute width=520px left=530px top=42px style="border: 1px solid #bbb; border-radius: 4px;"}
+:::
+
+::::

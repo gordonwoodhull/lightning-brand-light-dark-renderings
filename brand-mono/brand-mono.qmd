@@ -1,9 +1,11 @@
 ---
-brand: brand-1.yml
+title: brand.yml demo
+format:
+  # html: default
+  typst:
+    logo:
+      padding: 1.4in 0.75in
 ---
-
-## brand.yml demo
-
 Here is text with a [link](https://example.com).
 
 And some inline code: `def identity(x): return x`{.python}

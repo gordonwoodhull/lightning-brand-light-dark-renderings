@@ -2,9 +2,11 @@ color:
   background: '#f3f3f8'
   foreground: '#113322'
 typography:
-  base: Helvetica Neue
+  base:
+    family: Helvetica Neue
+    size: 32px
   headings:
     family: American Typewriter
-    color: '#111133'
+    color: '#11226d'
 logo:
   small: sun-face.png
