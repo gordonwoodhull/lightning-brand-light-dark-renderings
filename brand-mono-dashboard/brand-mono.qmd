@@ -3,6 +3,7 @@ title: brand.yml demo
 format:
   dashboard: default
 ---
+
 Here is text with a [link](https://example.com).
 
 And some inline code: `def identity(x): return x`{.python}

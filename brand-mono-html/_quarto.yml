@@ -1,5 +1,6 @@
 project:
   type: website
+theme: [h1hack.scss, brand]
 website:
   sidebar:
     style: "docked"

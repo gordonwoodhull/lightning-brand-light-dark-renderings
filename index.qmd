@@ -117,3 +117,109 @@ format: typst
 :::
 
 ::::
+
+---
+
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: html
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-html/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-html/brand-light-dark-html-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: html
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-html/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-html/brand-light-dark-html-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: dashboard
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-dashboard/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-dashboard/brand-light-dark-dashboard-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top=0 left='{{< meta format-pos >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: dashboard
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-dashboard/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-dashboard/brand-light-dark-dashboard-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::

@@ -5,3 +5,4 @@ _site/
 .python-version
 .DS_Store
 .gitignore
+.ipynb_checkpoints/

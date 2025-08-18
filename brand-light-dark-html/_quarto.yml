@@ -1,0 +1,11 @@
+project:
+  type: website
+theme:
+  light: [h1hack.scss, brand]
+  dark: [h1hack.scss, brand, dark-fixups.scss]
+website:
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - index.qmd
