@@ -10,6 +10,9 @@ demo-width: 520px
 demo-left: 530px
 demo-top: 42px
 demo-style: "border: 1px solid #bbb; border-radius: 4px;"
+include-in-header:
+  text: |
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.36.1/min/vs/loader.min.js"></script>
 ---
 
 ::: {#filename filename=index.qmd}
@@ -515,3 +518,43 @@ respect-user-color-scheme: true
 [https://examples.quarto.pub/lightdark-renderings-examples/](https://examples.quarto.pub/lightdark-renderings-examples/)
 
 :::
+
+---
+
+## Interactive Code Editor Demo
+
+```{=html}
+<div id="monaco-editor-demo" style="width:100%; height:400px;"></div>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    require.config({ paths: { vs: 'https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.36.1/min/vs' }});
+    require(['vs/editor/editor.main'], function() {
+      const editor = monaco.editor.create(document.getElementById('monaco-editor-demo'), {
+        value: 'import altair as alt, pandas as pd, numpy as np\n\nr = np.arange(0, 2, 0.01)\nalt.Chart(pd.DataFrame({\n    "theta": 2*np.pi*r, \n    "radius": r\n})).mark_line(\n    stroke="blue", \n    strokeWidth=2\n).encode(\n    theta="theta:Q",\n    radius="radius:Q".scale(type="linear", range=[0, 150])\n)',
+        language: 'python',
+        theme: 'vs-dark',
+        readOnly: true,
+        cursorBlinking: 'blink',
+        cursorStyle: 'line',
+        fontSize: 18,
+        minimap: { enabled: false },
+        scrollBeyondLastLine: false,
+        contextmenu: false
+      });
+
+      // Set cursor position
+      editor.setPosition({ lineNumber: 5, column: 12 });
+
+      // Add a text selection
+      editor.setSelection(new monaco.Range(3, 1, 3, 25));
+
+      // Handle slide transitions
+      Reveal.addEventListener('slidechanged', function(event) {
+        if (event.currentSlide.contains(document.getElementById('monaco-editor-demo'))) {
+          editor.layout();
+        }
+      });
+    });
+  });
+</script>
+```
