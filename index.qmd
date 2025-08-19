@@ -1,5 +1,5 @@
 ---
-title: brand.yml and dark mode in quarto
+title: brand.yml and dark mode in Quarto
 format: revealjs
 margin: 0.04
 revealjs-plugins:
@@ -501,3 +501,17 @@ brand-mode: dark
 :::
 
 ::::
+
+---
+
+::: {.absolute top=200 left=350}
+```{.yaml style="border: none" code-line-numbers="false"}
+respect-user-color-scheme: true
+```
+:::
+
+::: {.absolute top=350 left=25}
+
+[https://examples.quarto.pub/lightdark-renderings-examples/](https://examples.quarto.pub/lightdark-renderings-examples/)
+
+:::
