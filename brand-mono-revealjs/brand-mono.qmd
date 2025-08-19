@@ -1,7 +1,6 @@
 ---
 title: brand.yml demo
-format:
-  revealjs: default
+format: revealjs
 ---
 
 
@@ -9,7 +8,8 @@ format:
 
 Here is text with a [link](https://example.com).
 
-And some inline code: `def identity(x): return x`{.python}
+And some inline code:\
+`def identity(x): return x`{.python}
 
 And a code block:
 

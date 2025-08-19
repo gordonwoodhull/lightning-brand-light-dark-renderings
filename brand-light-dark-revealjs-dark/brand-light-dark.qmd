@@ -1,0 +1,26 @@
+---
+title: brand.yml demo
+format: revealjs
+brand-mode: dark
+---
+
+### This is a heading
+
+Here is text with a [link](https://example.com).
+
+And some inline code:\
+`def identity(x): return x`{.python}
+
+And a code block:
+
+```{.r}
+fib <- function(n) {
+  if (n <= 0) {
+    return(NULL)
+  } else if (n < 3) {
+    return(n - 1)
+  } else {
+    return(fib(n - 1) + fib(n - 2))
+  }
+}
+```

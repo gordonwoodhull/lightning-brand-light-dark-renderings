@@ -4,7 +4,8 @@ format: revealjs
 margin: 0.04
 revealjs-plugins:
  - imagemover
-format-pos: 800px
+format-twoline-top: -10px
+format-left: 800px
 demo-width: 520px
 demo-left: 530px
 demo-top: 42px
@@ -15,7 +16,7 @@ demo-style: "border: 1px solid #bbb; border-radius: 4px;"
 :::
 
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: html
 ```
@@ -42,7 +43,7 @@ format: html
 ---
 
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: dashboard
 ```
@@ -68,7 +69,7 @@ format: dashboard
 
 ---
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: revealjs
 ```
@@ -94,7 +95,7 @@ format: revealjs
 
 ---
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: typst
 ```
@@ -120,7 +121,7 @@ format: typst
 
 ---
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: html
 ```
@@ -147,7 +148,7 @@ format: html
 
 ---
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: html
 ```
@@ -173,7 +174,7 @@ format: html
 
 ---
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: dashboard
 ```
@@ -200,7 +201,7 @@ format: dashboard
 
 ---
 
-::: {.absolute top=0 left='{{< meta format-pos >}}'}
+::: {.absolute top=0 left='{{< meta format-left >}}'}
 ```{.yaml style="border: none" code-line-numbers="false"}
 format: dashboard
 ```
@@ -220,6 +221,116 @@ format: dashboard
 ::: {.column width="50%"}
 
 ![](brand-light-dark-dashboard/brand-light-dark-dashboard-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+::: {.absolute top='{{< meta format-twoline-top >}}' left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: typst
+brand-mode: light
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-typst-light/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-typst-light/brand-light-dark-typst-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top='{{< meta format-twoline-top >}}' left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: typst
+brand-mode: dark
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-typst-dark/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-typst-dark/brand-light-dark-typst-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+::: {.absolute top='{{< meta format-twoline-top >}}' left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: revealjs
+brand-mode: light
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-revealjs-light/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-revealjs-light/brand-light-dark-revealjs-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top='{{< meta format-twoline-top >}}' left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: revealjs
+brand-mode: dark
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+``` {.yaml filename="_brand.yml"}
+{{< include "brand-light-dark-revealjs-dark/_brand.yml" >}}
+
+```
+
+:::
+
+::: {.column width="50%"}
+
+![](brand-light-dark-revealjs-dark/brand-light-dark-revealjs-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
 :::
 
 ::::

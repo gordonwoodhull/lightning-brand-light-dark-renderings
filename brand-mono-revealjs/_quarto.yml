@@ -6,3 +6,8 @@ website:
     search: true
     contents:
       - index.qmd
+format:
+  revealjs:
+    width: 700
+    height: 700
+highlight-style: a11y

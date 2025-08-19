@@ -1,0 +1,13 @@
+project:
+  type: website
+website:
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - index.qmd
+format:
+  revealjs:
+    width: 700
+    height: 700
+highlight-style: a11y

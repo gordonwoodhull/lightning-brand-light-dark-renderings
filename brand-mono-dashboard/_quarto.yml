@@ -6,3 +6,4 @@ website:
     search: true
     contents:
       - index.qmd
+highlight-style: a11y

@@ -1,0 +1,9 @@
+include-in-header:
+  - text: |
+      <style>
+      .reveal .slide-logo {
+        max-height: unset;
+        height: 100px;
+      }
+      </style>
+# https://github.com/quarto-dev/quarto-cli/discussions/7205
