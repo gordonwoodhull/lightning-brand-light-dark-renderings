@@ -1,0 +1,8 @@
+color:
+  background: '#0f0412'
+  foreground: '#f8f8f8'
+typography:
+  headings:
+    color: '#eeeeff'
+  monospace-block:
+    background-color: '#ffffff20'

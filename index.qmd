@@ -334,3 +334,170 @@ brand-mode: dark
 :::
 
 ::::
+
+---
+
+::: {.absolute top=0 left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: html
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+````
+```{{python}}
+{{< include "renderings-html/altair-renderings.py" >}}
+```
+````
+
+:::
+
+::: {.column width="50%"}
+
+![](renderings-html/renderings-html-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top=0 left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: html
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+````
+```{{python}}
+{{< include "renderings-html/altair-renderings.py" >}}
+```
+````
+
+:::
+
+::: {.column width="50%"}
+
+![](renderings-html/renderings-html-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top=0 left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: dashboard
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+````
+```{{r}}
+{{< include "renderings-dashboard/ggplot-renderings.R" >}}
+```
+````
+
+:::
+
+::: {.column width="50%"}
+
+![](renderings-dashboard/renderings-dashboard-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+::: {.absolute top=0 left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: dashboard
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+````
+```{{r}}
+{{< include "renderings-dashboard/ggplot-renderings.R" >}}
+```
+````
+
+:::
+
+::: {.column width="50%"}
+
+![](renderings-dashboard/renderings-dashboard-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+---
+
+::: {.absolute top='{{< meta format-twoline-top >}}' left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: typst
+brand-mode: light
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+````
+```{{python}}
+{{< include "renderings-typst-light/plotnine-renderings.py" >}}
+```
+````
+
+:::
+
+::: {.column width="50%"}
+
+![](renderings-typst-light/renderings-typst-light.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::
+
+
+---
+
+::: {.absolute top='{{< meta format-twoline-top >}}' left='{{< meta format-left >}}'}
+```{.yaml style="border: none" code-line-numbers="false"}
+format: typst
+brand-mode: dark
+```
+:::
+
+:::: {.columns}
+
+::: {.column width="50%" style="padding-top: 54px"}
+
+````
+```{{python}}
+{{< include "renderings-typst-light/plotnine-renderings.py" >}}
+```
+````
+
+:::
+
+::: {.column width="50%"}
+
+![](renderings-typst-dark/renderings-typst-dark.png){.absolute width='{{< meta demo-width >}}' left='{{< meta demo-left >}}' top='{{< meta demo-top >}}' style='{{< meta demo-style >}}'}
+:::
+
+::::

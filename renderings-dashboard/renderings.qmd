@@ -1,0 +1,24 @@
+---
+title: brand.yml demo
+format: dashboard
+---
+
+Here is a spiral rendered in ggplot2:
+
+
+```{r}
+#| echo: false
+#| warning: false
+library(quarto)
+library(ggplot2)
+
+light_theme <- theme_brand_ggplot2("brand-light.yml")
+dark_theme <- theme_brand_ggplot2("brand-dark.yml")
+```
+
+```{r}
+#| echo: false
+#| fig-width: 5
+#| fig-height: 4.375
+{{< include ggplot-renderings.R >}}
+```

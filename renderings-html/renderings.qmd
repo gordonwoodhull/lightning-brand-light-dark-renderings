@@ -1,0 +1,24 @@
+---
+title: brand.yml demo
+format:
+  html: default
+---
+Here is a spiral rendered in Altair:
+
+
+```{python}
+#| echo: false
+from quarto import theme_brand_altair
+import altair as alt
+
+light_theme = theme_brand_altair('brand-light.yml')
+dark_theme = theme_brand_altair('brand-dark.yml')
+
+alt.theme.register('light_theme', enable=False)(light_theme)
+alt.theme.register('dark_theme', enable=False)(dark_theme);
+```
+
+```{python}
+#| echo: false
+{{< include altair-renderings.py >}}
+```

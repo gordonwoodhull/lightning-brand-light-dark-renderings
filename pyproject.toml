@@ -6,9 +6,14 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "altair>=5.5.0",
+    "brand-yml>=0.1.1",
     "jupyter>=1.1.1",
     "nbconvert>=7.16.6",
     "nbformat>=5.10.4",
     "pandas>=2.3.1",
     "plotnine>=0.15.0",
+    "quarto",
 ]
+
+[tool.uv.sources]
+quarto = { git = "https://github.com/quarto-dev/quarto-python" }

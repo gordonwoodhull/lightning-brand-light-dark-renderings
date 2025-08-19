@@ -1,0 +1,6 @@
+color:
+  background: '#f3f3f8'
+  foreground: '#113322'
+typography:
+  headings:
+    color: '#11226d'
